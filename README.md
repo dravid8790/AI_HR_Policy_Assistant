@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 
 # AI HR Policy Assistant
 **Internship Task:** AI-RH-010  
@@ -151,3 +152,7 @@ The included policy content and figures are **sample/demo data copied from the i
 4. Submit helpful/not-helpful feedback.
 5. Open the admin dashboard and show analytics.
 6. Upload a sample `.txt` policy and ask a question about it.
+=======
+# AI_HR_Policy_Assistant
+AI HR Policy Assistant is a Python-based chatbot that helps employees get instant answers to HR-related queries about leave policies, working hours, employee benefits, code of conduct, and grievance procedures using NLP and machine learning.
+>>>>>>> 1eb9d2ec55b0a94d06bd144ebfe271f5d48a0444
