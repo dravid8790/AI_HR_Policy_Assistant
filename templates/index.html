@@ -1,0 +1,21 @@
+
+{% extends "base.html" %}{% block title %}Chat · AI HR Policy Assistant{% endblock %}
+{% block content %}
+<section class="hero"><div><span class="eyebrow">EMPLOYEE SELF-SERVICE</span><h1>Your HR policy<br><em>help desk.</em></h1><p>Ask questions in everyday language. Get quick answers from the sample HR policy knowledge base.</p></div><div class="hero-mark">✦</div></section>
+<div class="chat-layout"><aside class="side-panel"><h3>Explore topics</h3>
+<button class="topic" data-question="How many casual and sick leaves do I get?">📅 <span>Leave policy</span></button>
+<button class="topic" data-question="What are the working hours and overtime rules?">⏰ <span>Working hours</span></button>
+<button class="topic" data-question="What is the code of conduct?">🧭 <span>Code of conduct</span></button>
+<button class="topic" data-question="What health insurance benefits are available?">♡ <span>Benefits</span></button>
+<button class="topic" data-question="How can I raise a grievance?">⚑ <span>Grievance</span></button>
+<button class="topic" data-question="When are performance reviews conducted?">↗ <span>Performance</span></button>
+<div class="side-note">Answers use demonstration policies. Confirm actual entitlements with your HR team.</div></aside>
+<section class="chat-card"><div class="chat-head"><div class="bot-avatar">✦</div><div><b>HR Assistant</b><small><span class="online"></span> Ready to help</small></div><span class="secure">NLP · TF-IDF</span></div>
+<div id="messages" class="messages"><div class="message bot"><div class="bubble">Hi there! I'm your HR Policy Assistant. Ask me about leave, working hours, benefits, workplace conduct, grievances or performance reviews. What would you like to know?</div><small>Assistant · now</small></div></div>
+<div class="suggestions"><button data-question="What is the leave application process?">Leave application process</button><button data-question="Can I work from home?">Work from home</button><button data-question="How do I report an issue?">Report an issue</button></div>
+<form id="chat-form" class="composer"><input id="question" maxlength="1000" placeholder="Type your HR question here..." autocomplete="off"><button id="send" type="submit">Send ↗</button></form>
+<div class="feedback" id="feedback" hidden><span>Was this answer helpful?</span><button data-rating="helpful">Yes</button><button data-rating="not_helpful">Not really</button><small id="feedback-status"></small></div>
+</section></div>
+<p class="disclaimer">This assistant provides information from a sample knowledge base, not official HR, legal or employment advice.</p>
+{% endblock %}
+{% block scripts %}<script src="{{ url_for('static', filename='js/chat.js') }}"></script>{% endblock %}

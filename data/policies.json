@@ -1,0 +1,91 @@
+{
+  "notice": "DEMO / SAMPLE POLICY DATA ONLY. Replace with your organization's approved HR policies before real use. Values are illustrative and are not legal or employment advice.",
+  "policies": {
+    "leave_policy": {
+      "title": "Leave Policy",
+      "keywords": [
+        "leave",
+        "vacation",
+        "holiday",
+        "time off",
+        "casual leave",
+        "sick leave",
+        "earned leave",
+        "maternity",
+        "paternity",
+        "encashment"
+      ],
+      "content": "Leave Policy Overview:\n- Casual Leave: 12 days per year\n- Sick Leave: 10 days per year\n- Earned Leave: 15 days per year\n- Maternity Leave: 180 days\n- Paternity Leave: 15 days\n\nLeave Application Process:\n1. Apply through the HR portal at least 3 days in advance.\n2. Get approval from your reporting manager.\n3. For sick leave, inform your manager on the same day.\n4. Emergency leaves can be applied retrospectively.\n\nLeave Encashment:\n- Up to 5 earned leaves can be encashed per year.\n- Encashment is processed in the last quarter."
+    },
+    "working_hours": {
+      "title": "Working Hours Policy",
+      "keywords": [
+        "working hours",
+        "timing",
+        "shift",
+        "overtime",
+        "flexible",
+        "work from home",
+        "hybrid",
+        "lunch break"
+      ],
+      "content": "Standard Working Hours:\n- Monday to Friday: 9:00 AM to 6:00 PM\n- Lunch Break: 1 hour (1:00 PM to 2:00 PM)\n- Total: 40 hours per week\n\nFlexible Work Options:\n- Flexi-time: Start between 8:00 AM and 10:00 AM.\n- Work from Home: 2 days per week (with manager approval).\n- Hybrid Model: Available for eligible roles.\n\nOvertime:\n- Overtime is compensated with compensatory off.\n- Prior approval is required from the reporting manager."
+    },
+    "code_of_conduct": {
+      "title": "Code of Conduct",
+      "keywords": [
+        "code of conduct",
+        "behavior",
+        "ethics",
+        "professional",
+        "discipline",
+        "dress code",
+        "harassment",
+        "confidentiality"
+      ],
+      "content": "Professional Conduct:\n1. Maintain professional behavior at all times.\n2. Respect colleagues, clients and stakeholders.\n3. Avoid conflicts of interest.\n4. Maintain confidentiality of company information.\n\nWorkplace Ethics:\n- Honest and transparent communication.\n- No discrimination or harassment.\n- No substance abuse during work hours.\n- Report unethical behavior to HR.\n\nDress Code:\n- Business casual on regular days.\n- Business formal for client meetings.\n- Casual on Fridays (within limits)."
+    },
+    "benefits": {
+      "title": "Benefits & Compensation",
+      "keywords": [
+        "benefits",
+        "insurance",
+        "health",
+        "pf",
+        "provident fund",
+        "salary",
+        "gratuity",
+        "nps",
+        "reimbursement"
+      ],
+      "content": "Health & Insurance:\n- Group Health Insurance: ₹5 lakhs coverage for employee + family.\n- Group Personal Accident Insurance.\n- Life Insurance: 3x annual salary.\n\nRetirement Benefits:\n- Provident Fund (PF): 12% of basic salary.\n- Gratuity: Applicable after 5 years of service.\n- National Pension Scheme (NPS): Optional.\n\nOther Benefits:\n- Annual health checkup.\n- Gym membership reimbursement.\n- Employee assistance program (EAP).\n- Learning & development allowance."
+    },
+    "grievance": {
+      "title": "Grievance Redressal",
+      "keywords": [
+        "grievance",
+        "complaint",
+        "issue",
+        "problem",
+        "concern",
+        "report",
+        "hr helpdesk",
+        "whistleblower"
+      ],
+      "content": "Grievance Redressal Process:\n1. Informal Resolution: Discuss with your manager first, where appropriate.\n2. Formal Complaint: Submit a written complaint to HR.\n3. Investigation: HR will investigate within 7 working days.\n4. Resolution: Appropriate action will be taken.\n5. Appeal: If unsatisfied, appeal to the Grievance Committee.\n\nContact:\n- HR Helpdesk: hr@company.com\n- Grievance Officer: grievance@company.com\n- Anonymous Reporting: whistleblower@company.com\n\nConfidentiality:\n- All complaints are treated confidentially.\n- No retaliation against complainants."
+    },
+    "performance": {
+      "title": "Performance Review",
+      "keywords": [
+        "performance",
+        "appraisal",
+        "review",
+        "rating",
+        "promotion",
+        "salary revision",
+        "feedback"
+      ],
+      "content": "Performance Review Cycle:\n- Mid-Year Review: July.\n- Annual Review: January.\n- Continuous Feedback: Ongoing.\n\nRating Scale:\n- 5: Outstanding (Top 10%).\n- 4: Exceeds Expectations.\n- 3: Meets Expectations.\n- 2: Needs Improvement.\n- 1: Unsatisfactory.\n\nPromotion Criteria:\n- Consistent 4+ rating for 2 years.\n- Completion of required training.\n- Manager recommendation.\n- Available position at the next level.\n\nSalary Revision:\n- Based on performance rating, market benchmarking and budget availability.\n- Typically 8–15% for meets expectations."
+    }
+  }
+}
